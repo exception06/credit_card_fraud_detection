@@ -115,7 +115,7 @@ The saved pipeline is loaded again to verify that it produces identical predicti
 ## Project Structure
 
 ```text
-Credit-Card-Fraud-Detection/
+credit_card_fraud_detection/
 │
 ├── data/
 │   └── creditcard.csv
@@ -136,13 +136,13 @@ Credit-Card-Fraud-Detection/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/exception06/credit-card-fraud-detection.git
+git clone https://github.com/exception06/credit_card_fraud_detection
 ```
 
 ### 2. Navigate to the Project Directory
 
 ```bash
-cd credit-card-fraud-detection
+cd credit_card_fraud_detection
 ```
 
 ### 3. Create a Virtual Environment (Optional)
